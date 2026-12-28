@@ -5293,6 +5293,14 @@ body[data-page="tienda"] [data-reflow-type="product-list"] {
   border-bottom: 0;
 }
 
+@media (max-width: 600px) {
+  .article-table--fit { min-width: 0; font-size: .84rem; }
+  .article-table--fit th,
+  .article-table--fit td { padding: 10px 9px; overflow-wrap: break-word; }
+  .article-table--fit thead th { font-size: .66rem; letter-spacing: .04em; }
+  .article-table--fit tbody th { white-space: normal; }
+}
+
 .article-aside .aside-treatment + .aside-treatment {
   background: var(--forest-2);
 }
