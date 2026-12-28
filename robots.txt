@@ -6,4 +6,4 @@ Disallow: /pago-cancelado.html
 Disallow: /canjear.html
 Disallow: /api/
 
-Sitemap: https://loemarina.es/sitemap.xml
+Sitemap: https://www.loemarina.com/sitemap.xml
